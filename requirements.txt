@@ -1,0 +1,8 @@
+streamlit>=1.38,<2
+pandas>=2.0
+plotly>=5.20
+sqlalchemy>=2.0
+pydantic>=2.7
+python-dotenv>=1.0
+groq>=0.9
+pytest>=8.0
